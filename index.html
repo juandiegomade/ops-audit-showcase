@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diagnostic Audit — Sample Findings</title>
+<style>
+  :root{
+    --ink:#16232e; --amber:#a05a1c; --amber-light:#d98a35;
+    --muted:#5b6773; --line:#e3e6e8; --bg:#f7f6f3; --card:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:'Georgia','Liberation Serif',serif; line-height:1.6;
+  }
+  .sans{font-family:-apple-system,'Segoe UI',Arial,sans-serif;}
+  .wrap{max-width:880px; margin:0 auto; padding:0 24px;}
+
+  header{border-bottom:2px solid var(--ink); padding:48px 0 32px;}
+  .eyebrow{
+    font-family:-apple-system,sans-serif; font-size:12px; letter-spacing:.14em;
+    text-transform:uppercase; color:var(--amber); font-weight:700; margin-bottom:12px;
+  }
+  h1{font-size:clamp(28px,4vw,42px); line-height:1.15; margin:0 0 16px;}
+  .sub{font-size:17px; color:var(--muted); font-style:italic; max-width:60ch;}
+
+  .band{
+    background:var(--ink); color:#f4f2ee; padding:28px 32px; margin:32px 0;
+    display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px;
+  }
+  .band .num{font-size:40px; color:var(--amber-light);}
+  .band .label{font-family:-apple-system,sans-serif; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:#b9c2ca;}
+  .band .cta{
+    font-family:-apple-system,sans-serif; background:var(--amber); color:var(--ink);
+    padding:12px 22px; border-radius:4px; text-decoration:none; font-weight:700; font-size:14px;
+    white-space:nowrap;
+  }
+
+  section{margin:44px 0;}
+  h2{font-size:22px; margin:0 0 6px;}
+  p{margin:0 0 14px; font-size:16px;}
+  .findings{display:flex; gap:20px; flex-wrap:wrap; margin:20px 0;}
+  .finding{flex:1 1 240px; border-top:2px solid var(--ink); padding-top:10px;}
+  .finding .v{font-size:24px; color:var(--ink);}
+  .finding .l{font-family:-apple-system,sans-serif; font-size:11px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted);}
+
+  .shot{
+    border:1px solid var(--line); border-radius:6px; overflow:hidden; margin:20px 0;
+    box-shadow:0 8px 24px rgba(22,35,46,0.08);
+  }
+  .shot img{display:block; width:100%; height:auto;}
+  .caption{font-family:-apple-system,sans-serif; font-size:12.5px; color:var(--muted); margin-top:-8px;}
+
+  .how{background:var(--card); border:1px solid var(--line); border-radius:6px; padding:24px 28px; margin:20px 0;}
+  .how ol{margin:0; padding-left:20px; font-family:-apple-system,sans-serif; font-size:14.5px; color:var(--ink);}
+  .how li{margin-bottom:10px;}
+
+  .cta-block{
+    text-align:center; padding:40px 24px; margin:48px 0 24px; border:1.5px solid var(--ink);
+  }
+  .cta-block h2{margin-bottom:10px;}
+  .cta-block p{font-family:-apple-system,sans-serif; color:var(--muted); font-size:14.5px;}
+  .btn{
+    display:inline-block; font-family:-apple-system,sans-serif; background:var(--amber);
+    color:var(--ink); padding:14px 28px; border-radius:4px; text-decoration:none;
+    font-weight:700; font-size:15px; margin-top:12px;
+  }
+  .btn.secondary{background:transparent; border:1.5px solid var(--ink); color:var(--ink); margin-left:10px;}
+
+  footer{
+    font-family:-apple-system,sans-serif; font-size:12px; color:var(--muted);
+    padding:28px 0 60px; border-top:1px solid var(--line); margin-top:40px; text-align:center;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="eyebrow">Sample Diagnostic Audit — Fractional Commercial Operations Analyst</div>
+    <h1>What twelve months of order data was actually hiding</h1>
+    <p class="sub">A sample audit built to show exactly what a mid-market distributor or multi-location retailer gets from a $500 Diagnostic Audit — before any pipeline gets built.</p>
+  </header>
+
+  <div class="band">
+    <div>
+      <div class="label">Revenue leakage found in one review</div>
+      <div class="num">$215,395</div>
+    </div>
+    <a class="cta" href="assets/sample-diagnostic-audit.pdf" target="_blank">Download the full sample PDF →</a>
+  </div>
+
+  <section>
+    <h2>Two blind spots, both quantified</h2>
+    <p>Most distributors and multi-location retailers run on exports and spreadsheets. Nothing is wrong with that — until it hides two very specific, very expensive problems: accounts that quietly stop ordering, and inventory that runs out on the products people actually want.</p>
+    <div class="findings">
+      <div class="finding">
+        <div class="v">$199,027</div>
+        <div class="l">In revenue tied to accounts gone quiet 90+ days — with zero internal alert</div>
+      </div>
+      <div class="finding">
+        <div class="v">$16,368</div>
+        <div class="l">Lost to stockouts on high-velocity SKUs, concentrated in 3 products</div>
+      </div>
+      <div class="finding">
+        <div class="v">53</div>
+        <div class="l">Order lines placed but not fully fulfilled — demand turned away</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What the audit actually looks like</h2>
+    <div class="shot"><img src="assets/cover_hires.png" alt="Audit report cover page"></div>
+    <p class="caption">Every audit opens with the one number that matters, before any methodology.</p>
+
+    <div class="shot"><img src="assets/dormant_hires.png" alt="Dormant accounts finding page"></div>
+    <p class="caption">Each account named, with its last order date and the revenue that went quiet with it — not a vague estimate.</p>
+
+    <div class="shot"><img src="assets/arch_hires.png" alt="Proposed architecture diagram"></div>
+    <p class="caption">The audit ends with the fix: the exact pipeline that turns this from a one-time review into a live dashboard.</p>
+  </section>
+
+  <section>
+    <h2>How this works</h2>
+    <div class="how">
+      <ol>
+        <li><b>You send a raw export</b> — whatever your POS/ERP already exports. No cleanup needed on your end.</li>
+        <li><b>5-7 page briefing back in days</b> — dormant accounts, stockout losses, and a proposed BigQuery + Power BI architecture, priced.</li>
+        <li><b>You decide from there</b> — the audit alone is often worth the $500. If it's worth building, the same findings become the spec for a fixed-price 3-4 week deployment.</li>
+      </ol>
+    </div>
+  </section>
+
+  <div class="cta-block">
+    <h2>Curious what's sitting in your own export?</h2>
+    <p>This sample used a synthetic dataset. A live audit runs on your actual order and inventory data.</p>
+    <a class="btn" href="mailto:you@example.com?subject=Diagnostic%20Audit%20inquiry">Request your audit</a>
+    <a class="btn secondary" href="assets/sample-diagnostic-audit.pdf" target="_blank">View sample PDF</a>
+  </div>
+
+  <footer>
+    Juan Diego Machado — Fractional Commercial Operations Analyst · Sample deliverable built on a synthetic dataset
+  </footer>
+
+</div>
+</body>
+</html>
